@@ -104,7 +104,7 @@ body {
     height: 42px;
     width: 95px;
 
-    background: #8201d3;
+    background: #9d00ff;
 
     display: flex;
     align-items: center;
@@ -121,7 +121,7 @@ body {
 }
 
 .nav-download:hover {
-    background: #d58ae0;
+    background: #b947ff;
 }
 
 
@@ -209,6 +209,12 @@ body {
     text-transform: uppercase;
 
     transition: 0.2s;
+    word-spacing: 3px;
+
+}
+
+svg {
+    margin-left: 10px;
 }
 
 .download-button:hover {
