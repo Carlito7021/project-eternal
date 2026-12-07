@@ -1,0 +1,290 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    background: #171717;
+    font-family: 'Roboto', sans-serif;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    height: 42px;
+
+    background: #252525;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: relative;
+    z-index: 10;
+}
+
+/* LEFT NAV */
+.nav-left {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+/* LOGO */
+.logo {
+    width: 50px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo img {
+    width: 29px;
+    height: 29px;
+    object-fit: contain;
+}
+
+/* NAV LINKS */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    margin-left: 12px;
+}
+
+.nav-links a {
+    color: #c9c9c9;
+    text-decoration: none;
+
+    font-size: 11px;
+    font-weight: 500;
+
+    letter-spacing: 0.4px;
+
+    transition: 0.2s;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+/* RIGHT NAV */
+.nav-right {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+/* USERNAME */
+.username {
+    color: #c9c9c9;
+    text-decoration: none;
+
+    font-size: 11px;
+    font-weight: 500;
+
+    padding: 0 28px;
+}
+
+.username span {
+    font-size: 13px;
+}
+
+/* DOWNLOAD NAV */
+.nav-download {
+    height: 42px;
+    width: 95px;
+
+    background: #c16bd0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #171717;
+    text-decoration: none;
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+
+    transition: 0.2s;
+}
+
+.nav-download:hover {
+    background: #d58ae0;
+}
+
+
+/* HERO SECTION */
+.hero {
+    width: 100%;
+    height: calc(100vh - 42px);
+    min-height: 500px;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    background-image:
+        url("background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* HERO CONTENT */
+.hero-content {
+    position: relative;
+
+    margin-left: 4.7%;
+    margin-top: -5px;
+
+    z-index: 2;
+}
+
+/* MAIN TITLE */
+.hero h1 {
+    font-family: 'Anton', sans-serif;
+
+    font-size: clamp(38px, 5vw, 64px);
+    font-weight: 400;
+
+    line-height: 1.15;
+
+    color: #ffffff;
+
+    letter-spacing: -1px;
+    text-transform: uppercase;
+}
+
+/* SECOND TITLE */
+.hero h2 {
+    font-family: 'Anton', sans-serif;
+
+    font-size: clamp(27px, 3.3vw, 43px);
+    font-weight: 400;
+
+    line-height: 1.3;
+
+    color: white;
+
+    margin-top: 12px;
+
+    text-transform: uppercase;
+}
+
+.classic {color:#fff000}
+
+/* DOWNLOAD BUTTON */
+.download-button {
+    width: 431px;
+    height: 85px;
+
+    margin-top: 25px;
+
+    background: #fff000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #000000;
+    text-decoration: none;
+
+    font-family: 'Anton', sans-serif;
+    font-size: 30px;
+
+    text-transform: uppercase;
+
+    transition: 0.2s;
+}
+
+.download-button:hover {
+    background: #ffe000;
+    transform: scale(1.02);
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .navbar {
+        height: 50px;
+    }
+
+    .nav-links {
+        gap: 12px;
+        margin-left: 5px;
+    }
+
+    .nav-links a {
+        font-size: 9px;
+    }
+
+    .username {
+        display: none;
+    }
+
+    .nav-download {
+        height: 50px;
+        width: 85px;
+    }
+
+    .hero {
+        height: calc(100vh - 50px);
+        background-position: 60% center;
+    }
+
+    .hero-content {
+        margin-left: 5%;
+        max-width: 90%;
+    }
+
+    .hero h1 {
+        font-size: clamp(32px, 8vw, 52px);
+    }
+
+    .hero h2 {
+        font-size: clamp(24px, 6vw, 34px);
+    }
+
+    .download-button {
+        width: 100%;
+        max-width: 350px;
+        height: 65px;
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .logo {
+        width: 38px;
+    }
+
+    .nav-links {
+        gap: 9px;
+    }
+
+    .nav-links a {
+        font-size: 8px;
+    }
+
+    .nav-download {
+        width: 75px;
+        font-size: 8px;
+    }
+
+}
