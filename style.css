@@ -257,7 +257,7 @@ body {
 
 /* HOVER */
 .download-button:hover {
-    background: #fff000;
+    background: #00ff40;
     transform: scale(1.02);
 
     box-shadow: 0 0 25px rgba(255, 240, 0, 0.35);
