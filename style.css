@@ -142,17 +142,23 @@ body {
     align-items: center;
 
     background-image:
-        url("background.jpg");
+        url("background\ 2.jpeg");
 
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    transform: scale(1);
+    transform-origin: center;
+
+
+    overflow: hidden;
 }
+
 
 .painel-transparente {
   /* Largura e altura do painel */
-  width: 100%;
-  max-width: 480px;
+  width: 105%;
+  max-width: 500px;
   min-height: 100vh;
   
   /* PRETO TRANSPARENTE: rgba(vermelho, verde, azul, opacidade) */
@@ -265,8 +271,8 @@ html, body {
 
 /* DOWNLOAD BUTTON */
 .download-button {
-    width: 431px;
-    height: 85px;
+    width: 435px;
+    height: 75px;
 
     margin-top: 30px;
 
@@ -342,15 +348,17 @@ svg {
 }
 
 .titulo-eternal {
-    font-family: arial, sans-serif;
-    font-size: 26px;
-    font-weight: 600;
+    font-family: 'Roboto', sans-serif !important;
+    font-size: 35px !important;
+    font-weight: 980 !important;
     text-transform: uppercase;
-    letter-spacing: 0.6px;
+    letter-spacing: 2.4px !important;
     color: #F3F5F7;
     line-height: 1.15;
     margin: 0 0 10px 0;
   }
+
+  .h1 {font-weight: 400;}
 
 
 /* RESPONSIVE */
