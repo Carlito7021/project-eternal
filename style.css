@@ -83,6 +83,12 @@ body {
     height: 100%;
 }
 
+.nav-leftb {    
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
 /* USERNAME */
 .username {
     color: #c9c9c9;
@@ -143,6 +149,37 @@ body {
     background-repeat: no-repeat;
 }
 
+.painel-transparente {
+  /* Largura e altura do painel */
+  width: 100%;
+  max-width: 480px;
+  min-height: 100vh;
+  
+  /* PRETO TRANSPARENTE: rgba(vermelho, verde, azul, opacidade) */
+  /* 0.82 significa 82% de opacidade (18% de transparência) */
+  background-color: rgba(14, 16, 19, 0.82);
+  
+  /* Garante espaçamento interno para os elementos */
+  padding: 120px 35px 40px 30px;
+  box-sizing: border-box;
+
+  /* OPCIONAL: Efeito de desfoque sutil (blur) no fundo, igual a jogos modernos */
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden; /* Impede que o conteúdo vaze para baixo e crie barra de rolagem */
+}
+
 /* HERO CONTENT */
 .hero-content {
     position: relative;
@@ -159,12 +196,12 @@ body {
 .hero h1 {
     font-family: 'Anton', sans-serif;
 
-    font-size: clamp(38px, 5vw, 64px);
-    font-weight: 400;
+    font-size: clamp(15px, 5vw, 64px);
+    font-weight: 15;
 
     line-height: 1.15;
 
-    color: #ffffff;
+    color: #fffdfd;
 
     letter-spacing: -1px;
     text-transform: uppercase;
@@ -188,20 +225,49 @@ body {
 
 .classic {color:#fff000}
 
+/* Título principal ("FORTNITE") */
+.titulo-jogo {
+  font-family: arial, sans-serif;
+  font-size: 28px;
+  font-weight: 70;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #F2F4F7;
+  margin: 0 0 12px 0;
+  line-height: 1.2;
+  padding-top: -40px;
+}
+
+/* Parágrafos descritivos */
+.texto-descricao {
+  font-family: 'Open Sans', 'Segoe UI', Roboto, Arial, sans-serif;
+  font-size: 13.5px;
+  font-weight: 400;
+  padding-top: -25px;
+  line-height: 1.48;
+  color: #D0D4D9;
+  margin: 0 0 14px 0;
+}
+
+.estado-servidor .status-online {
+  color: #16FF2A;
+  padding-top: 5px;
+}
+
 /* DOWNLOAD BUTTON */
 .download-button {
     width: 431px;
     height: 85px;
 
-    margin-top: 25px;
+    margin-top: 30px;
 
-    background: #fff000;
+    background: #8ada83;
 
     display: flex;
     align-items: center;
     justify-content: center;
 
-    color: #000000;
+    color: #ececec;
     text-decoration: none;
 
     font-family: 'Anton', sans-serif;
@@ -224,8 +290,8 @@ body {
 
     position: absolute;
 
-    top: 0;
-    left: -100%;
+    top: 10;
+    left: -170%;
 
     width: 45%;
     height: 100%;
