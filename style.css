@@ -339,7 +339,7 @@ html, body {
     text-transform: uppercase;
     letter-spacing: 2.4px !important;
 
-    color: #F3F5F7;
+    color: #dadada !important;
 
     line-height: 1;
     margin: 0 0 10px 0;
@@ -358,7 +358,7 @@ html, body {
     padding-top: -25px;
     line-height: 1.48;
 
-    color: #D0D4D9;
+    color: #bebebe;
 
     margin: 0 0 14px 0;
 }
@@ -369,7 +369,8 @@ html, body {
     align-items: center;
     gap: 8px;
 
-    margin-top: 25px;
+    margin-top: 27px;
+    color: #dadada;
 
     font-family: 'Inter', sans-serif;
     font-size: 10px;
@@ -379,16 +380,9 @@ html, body {
     height: 7px;
 }
 
-.status-indicator {
-    width: 7px;
-    height: 7px;
-    margin-top: 25px;
-    border-radius: 50%;
-
-    background: #58e77a;
-    box-shadow: 0 0 12px rgba(88, 231, 122, 0.65);
-
-    animation: status-pulse 1.8s ease-in-out infinite;
+.status-online {
+    color: #58e77a;
+    margin-top: 5px;
 }
 
 /* STATUS ANIMATION */
@@ -439,7 +433,7 @@ html, body {
     justify-content: center;
     gap: 12px;
 
-    color: #ececec;
+    color: #dadada;
     text-decoration: none;
 
     font-family: 'Roboto', sans-serif !important;
@@ -601,7 +595,6 @@ html, body {
 .hero-bottom-line {
     width: 34px;
     height: 1px;
-
     background: var(--accent);
 }
 
