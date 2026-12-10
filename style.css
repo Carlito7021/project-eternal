@@ -17,7 +17,7 @@
     --text-main: #f3f5f7;
     --text-muted: #c3c9c7;
     --accent: #8ada83;
-    --accent-bright: #a4f39b;
+    --accent-bright: #f39b9b;
 }
 
 /* BODY */
@@ -433,7 +433,7 @@ html, body {
     justify-content: center;
     gap: 12px;
 
-    color: #dadada;
+    color: #e6e6e6;
     text-decoration: none;
 
     font-family: 'Roboto', sans-serif !important;
@@ -442,7 +442,7 @@ html, body {
     text-transform: uppercase;
     word-spacing: -1px;
     letter-spacing: 0px;
-
+    background-color: #99C897;
 
     position: relative;
     overflow: hidden;
@@ -504,7 +504,7 @@ html, body {
 
 /* HOVER EFFECT */
 .download-button:hover {
-    background: #00ff40;
+    background: #aaffa7;
 
     transform: translate3d(
         var(--move-x),
