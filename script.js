@@ -12,9 +12,7 @@ const hero = document.querySelector(".hero") ||
              document.querySelector(".background");
 
 const imagens = [
-    "background 1.jpg",
-    "background 2.jpg",
-    "background 3.jpeg"
+    "background 3.jpeg",
 ];
 
 let imagemAtual = 0;
