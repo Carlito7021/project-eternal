@@ -439,7 +439,7 @@ html, body {
     font-family: 'Roboto', sans-serif !important;
     font-size: 22px;
     font-weight: 10px !important;
-    text-transform: uppercase;
+    text-transform:capitalize;
     word-spacing: -1px;
     letter-spacing: 0px;
     background-color: #99C897;
