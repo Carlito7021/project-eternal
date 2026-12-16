@@ -1,78 +1,74 @@
 
 /* =========================
    PROJECT ETERNAL SCRIPT
-   ========================= */
+========================= */
 
 
 /* =========================
    BACKGROUND SLIDESHOW
-   ========================= */
+========================= */
 
 const hero = document.querySelector(".hero") ||
              document.querySelector(".background");
 
 const imagens = [
-    "background 3.jpeg",
+    "background.png",
+    "mtl background1.png",
+    "mtl background2.png",
+    "mtl background4.png",
 ];
 
 let imagemAtual = 0;
+let slideshowInterval = null;
 
 
-/* CARREGAR IMAGENS */
+/* PRELOAD IMAGES */
 
-imagens.forEach((src) => {
-
-    const imagem = new Image();
-
-    imagem.src = src;
-
+const imagensCarregadas = imagens.map((src) => {
+    const img = new Image();
+    img.src = src;
+    return img;
 });
 
 
-/* TROCAR BACKGROUND */
+/* INITIAL BACKGROUND */
+
+if (hero && imagens.length > 0) {
+    hero.style.backgroundImage = `url("${imagens[0]}")`;
+}
+
+
+/* CHANGE BACKGROUND */
 
 function trocarBackground() {
-
     if (!hero || imagens.length < 2) return;
 
-    imagemAtual = (imagemAtual + 1) % imagens.length;
+    const proximaImagem = (imagemAtual + 1) % imagens.length;
 
-    const proximaImagem = new Image();
+    const img = imagensCarregadas[proximaImagem];
 
-    proximaImagem.onload = () => {
+    if (img.complete && img.naturalWidth > 0) {
+        imagemAtual = proximaImagem;
 
         hero.style.backgroundImage =
             `url("${imagens[imagemAtual]}")`;
-
-    };
-
-    proximaImagem.src = imagens[imagemAtual];
-
+    }
 }
 
 
-/* BACKGROUND INICIAL */
-
-if (hero && imagens.length > 0) {
-
-    hero.style.backgroundImage =
-        `url("${imagens[imagemAtual]}")`;
-
-}
-
-
-/* TROCA AUTOMÁTICA */
+/* AUTOMATIC SLIDESHOW */
 
 if (hero && imagens.length > 1) {
-
-    window.setInterval(trocarBackground, 5000);
-
+    slideshowInterval = window.setInterval(
+        trocarBackground,
+        5000
+    );
 }
 
 
 /* =========================
    DOWNLOAD BUTTON
-   ========================= */
+========================= */
 
 const button = document.querySelector("#downloadButton");
 
@@ -97,6 +93,7 @@ if (button) {
             const centroX = rect.width / 2;
             const centroY = rect.height / 2;
 
+
             /* MAGNETIC EFFECT */
 
             const moveX = (x - centroX) * 0.035;
@@ -104,6 +101,7 @@ if (button) {
 
             button.style.setProperty("--move-x", `${moveX}px`);
             button.style.setProperty("--move-y", `${moveY}px`);
+
 
             /* DYNAMIC SHINE */
 
